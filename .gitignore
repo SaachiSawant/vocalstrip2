@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Uploaded and processed files
+uploads/
+outputs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Demucs model cache
+*.th
+*.pth

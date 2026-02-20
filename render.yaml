@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: vocalstrip
+    env: python
+    region: oregon
+    plan: standard
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --timeout 600 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+    disk:
+      name: vocalstrip-data
+      mountPath: /var/data
+      sizeGB: 10
