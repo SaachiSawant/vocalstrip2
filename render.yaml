@@ -4,7 +4,7 @@ services:
     env: python
     region: oregon
     plan: standard
-    buildCommand: pip install -r requirements.txt
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt && pip install demucs --no-deps
     startCommand: gunicorn app:app --workers 1 --timeout 600 --bind 0.0.0.0:$PORT
     envVars:
       - key: PYTHON_VERSION

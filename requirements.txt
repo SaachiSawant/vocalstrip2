@@ -1,5 +1,12 @@
 flask>=3.0.0
 gunicorn>=21.2.0
-demucs>=4.0.1
 torch>=2.0.0
 torchaudio>=2.0.0
+soundfile
+numpy
+dora-search
+einops
+julius>=0.2.3
+openunmix>=1.0.0
+pyyaml
+tqdm
